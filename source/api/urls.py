@@ -1,4 +1,4 @@
-from webapp.views import add_view, multiply_view, subtract_view, divide_view
+from api.views import add_view, multiply_view, subtract_view, divide_view
 from django.urls import path
 
 urlpatterns = [
