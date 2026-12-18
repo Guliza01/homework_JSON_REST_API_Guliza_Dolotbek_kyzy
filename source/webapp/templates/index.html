@@ -23,10 +23,10 @@
         <br>
         <div class="mb-2 fs-lg">Выберите операцию действия</div>
         <div class="btn-group" role="group" aria-label="Basic mixed styles example">
-            <button type="button" class="btn-solid theme-danger" id="add">Add</button>
-            <button type="button" class="btn-solid theme-warning" id="subtract">Subtract</button>
-            <button type="button" class="btn-solid theme-success" id="multiply">Multiply</button>
-            <button type="button" class="btn-solid theme-accent" id="divide">Divide</button>
+            <button type="button" class="btn-solid theme-danger" data-url="{% url 'add' %}" id="add">Add</button>
+            <button type="button" class="btn-solid theme-warning" data-url="{% url 'subtract' %}" id="subtract">Subtract</button>
+            <button type="button" class="btn-solid theme-success" data-url="{% url 'multiply' %}" id="multiply">Multiply</button>
+            <button type="button" class="btn-solid theme-accent" data-url="{% url 'divide' %}" id="divide">Divide</button>
         </div>
         <div class="mt-5 d-flex fs-xl" >
             <div class="me-3">Ответ: </div>

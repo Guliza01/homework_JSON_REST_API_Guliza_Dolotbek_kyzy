@@ -18,8 +18,7 @@ function onClick(event) {
         'B': secondNumber.value
         });
 
-    const url = `/api/${link.id}/`;
-
+    const url = link.dataset.url;
     const cookies = document.cookie.split('; ');
     const csrfCookie = cookies.find(item => item.startsWith('csrftoken='));
     const csrfToken = csrfCookie?.split('=')[1];
