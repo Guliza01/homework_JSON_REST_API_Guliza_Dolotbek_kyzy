@@ -2,12 +2,13 @@ from django.shortcuts import render
 from django.http import JsonResponse
 import json
 
+
 def add_view(request):
     try:
         data = json.loads(request.body)
         a = int(data['A'])
         b = int(data['B'])
-        answer = a+b
+        answer = a + b
         return JsonResponse({'answer': answer}, status=200)
     except (json.JSONDecodeError, ValueError, TypeError, KeyError):
         return JsonResponse({'error': 'Enter the numbers A and B'}, status=400)
